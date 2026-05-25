@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.env
+*.local
+**/deploy/web/flag
+**/deploy/web/flag.txt
+**/deploy/web/flag.local
+**CHALLENGE_BRIEF_ZH.md
+**CTF_Deployment_and_Analysis_Guide.md
