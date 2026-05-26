@@ -6,9 +6,9 @@ services:
     restart: always
     read_only: true
     tmpfs:
-      - /tmp
-      - /srv/app/state
-      - /srv/app/public
+      - /tmp:mode=1777
+      - /srv/app/state:uid=1000,gid=1000,mode=755
+      - /srv/app/public:uid=1000,gid=1000,mode=755
     security_opt:
       - no-new-privileges:true
     cap_drop:
